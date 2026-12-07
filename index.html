@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+
+    <!-- Connect external CSS -->
+    <link rel="stylesheet" href="fitness-tracker.css">
+
+    <!-- Connect external JavaScript -->
+    <script src="fitness-tracker.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>💪 Fitness Tracker</h1>
+        <p>Track your workouts. Stay consistent. Reach your goals.</p>
+
+        <nav>
+            <button class="tab-button active" data-tab="home">Home</button>
+            <button class="tab-button" data-tab="workouts">My Workouts</button>
+            <button class="tab-button" data-tab="progress">My Progress</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="tab-content">
+            <h2>Log a Workout</h2>
+            <p>Enter your workout information below.</p>
+
+            <form id="workout-form">
+
+                <label for="workout-type">Workout Type:</label>
+                <select id="workout-type" required>
+                    <option value="">Select a workout</option>
+                    <option value="Cardio">Cardio</option>
+                    <option value="Strength Training">Strength Training</option>
+                    <option value="Walking">Walking</option>
+                    <option value="Running">Running</option>
+                    <option value="Yoga">Yoga</option>
+                    <option value="Pilates">Pilates</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="duration">Duration (minutes):</label>
+                <input
+                    type="number"
+                    id="duration"
+                    placeholder="Enter minutes"
+                    min="1"
+                    required
+                >
+
+                <label for="calories">Calories Burned:</label>
+                <input
+                    type="number"
+                    id="calories"
+                    placeholder="Enter calories (optional)"
+                    min="0"
+                >
+
+                <label for="workout-date">Workout Date:</label>
+                <input type="date" id="workout-date" required>
+
+                <button type="submit">Add Workout</button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- WORKOUTS SECTION -->
+        <section id="workouts" class="tab-content hidden">
+            <h2>My Workouts</h2>
+
+            <label for="filter-type">Filter Workouts:</label>
+
+            <select id="filter-type">
+                <option value="All">All Workouts</option>
+                <option value="Cardio">Cardio</option>
+                <option value="Strength Training">Strength Training</option>
+                <option value="Walking">Walking</option>
+                <option value="Running">Running</option>
+                <option value="Yoga">Yoga</option>
+                <option value="Pilates">Pilates</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <div id="workout-list">
+                <p>No workouts added yet.</p>
+            </div>
+        </section>
+
+        <!-- PROGRESS SECTION -->
+        <section id="progress" class="tab-content hidden">
+            <h2>My Progress</h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3>Total Workouts</h3>
+                    <p id="total-workouts">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Minutes</h3>
+                    <p id="total-minutes">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Calories</h3>
+                    <p id="total-calories">0</p>
+                </div>
+
+            </div>
+
+            <h3>Workout Summary</h3>
+            <div id="progress-summary">
+                <p>Start logging workouts to see your progress!</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Fitness Tracker | Stay Active. Stay Healthy.</p>
+    </footer>
+
+</body>
+</html>

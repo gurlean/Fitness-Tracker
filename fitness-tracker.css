@@ -1,0 +1,201 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #5b3b82;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 5px;
+}
+
+/* Navigation buttons */
+nav {
+    margin-top: 20px;
+}
+
+.tab-button {
+    background-color: white;
+    color: #5b3b82;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.tab-button:hover,
+.tab-button.active {
+    background-color: #d9c7ed;
+}
+
+/* Main content */
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #5b3b82;
+}
+
+/* Form elements */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+button {
+    font-family: Arial, sans-serif;
+}
+
+form button {
+    background-color: #5b3b82;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+form button:hover {
+    background-color: #432961;
+}
+
+/* Hidden sections */
+.hidden {
+    display: none;
+}
+
+/* Workout cards */
+.workout-card {
+    background-color: #f4f1f8;
+    padding: 15px;
+    border-left: 5px solid #5b3b82;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.workout-card h3 {
+    color: #5b3b82;
+}
+
+.delete-button {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background-color: #b52b27;
+}
+
+/* Progress cards */
+.stats-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 150px;
+    background-color: #eee5f7;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 15px;
+    color: #5b3b82;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Messages */
+#message {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background-color: #5b3b82;
+    color: white;
+    padding: 15px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tab-button {
+        padding: 10px;
+    }
+
+    .stats-container {
+        flex-direction: column;
+    }
+}
